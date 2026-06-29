@@ -1,0 +1,15 @@
+# Core
+crawl4ai
+qdrant-client
+beautifulsoup4
+playwright
+
+# API version (qindex_rag.py)
+openai
+anthropic
+
+# Local version (qindex_rag_local.py)
+ollama
+
+# Utilities
+python-dotenv
